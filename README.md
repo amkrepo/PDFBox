@@ -1,1 +1,1 @@
-# PDFBox
+PDFBox is a 100% client-side, single-file browser PDF toolkit that runs locally with zero server uploads, file limits, or watermarks. Built with pdf-lib and PDF.js, it lets you merge multiple PDFs in custom order, visually organize/rotate/delete pages, extract specific page ranges, pack PNG/JPEG images into a PDF, and extract selectable plain text—complete with dark and light themes.
